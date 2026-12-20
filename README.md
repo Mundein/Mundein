@@ -2,28 +2,26 @@
   <img src="https://raw.githubusercontent.com/Mundein/Mundein/main/assets/moon-banner.png" alt="Moon over the terrain, rendered as ASCII from a photograph" width="100%" />
 </p>
 
-# Michael Whisenand
+<img src="https://raw.githubusercontent.com/Mundein/Mundein/main/assets/header.svg" alt="Michael Whisenand — Business Program Manager · Fleet Operations · Site Readiness" />
 
-Business Program Manager · Fleet Operations · Site Readiness
-
-## About me
+<img src="https://raw.githubusercontent.com/Mundein/Mundein/main/assets/h-about.svg" alt="About me" />
 
 - Business Program Manager at **Magnit**, supporting **Waymo**. Depot network readiness and the automated gate access rollout.
 - After hours: [DeskHub Companion](https://github.com/Mundein/deskhub-companion) <!-- version:start -->(currently v1.7.3)<!-- version:end --> and Sorrel.
 - Los Angeles. Open to relocation.
 
-## Tools
+<img src="https://raw.githubusercontent.com/Mundein/Mundein/main/assets/h-tools.svg" alt="Tools" />
 
 Python · SQL · JavaScript · HTML/CSS · Google Sheets · Jira · Git
 
-## My GitHub analytics
+<img src="https://raw.githubusercontent.com/Mundein/Mundein/main/assets/h-analytics.svg" alt="My GitHub analytics" />
 
 | <img src="https://github-readme-stats.vercel.app/api?username=Mundein&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&icon_color=e08a3c&border_color=30363d" alt="Michael Whisenand's GitHub stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mundein&layout=compact&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="Most used languages" /> |
 | --- | --- |
 
 <img src="https://streak-stats.demolab.com?user=Mundein&background=0d1117&border=30363d&ring=8ab4f8&fire=e08a3c&currStreakLabel=8ab4f8&sideLabels=c9d1d9&currStreakNum=f8fafc&sideNums=f8fafc&dates=7d8590" alt="GitHub streak" />
 
-## Top repositories
+<img src="https://raw.githubusercontent.com/Mundein/Mundein/main/assets/h-repos.svg" alt="Top repositories" />
 
 <a href="https://github.com/Mundein/deskhub-companion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=deskhub-companion&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="deskhub-companion" /></a>
 <a href="https://github.com/Mundein/labor-planning-analytics"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=labor-planning-analytics&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="labor-planning-analytics" /></a>
