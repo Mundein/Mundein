@@ -45,12 +45,17 @@ jobs:
               print("Already current")
           EOF
 
+      - name: Regenerate the intro SVG at the same version
+        env:
+          TAG: ${{ steps.rel.outputs.tag }}
+        run: python3 scripts/render_intro.py "$TAG"
+
       - name: Commit if changed
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add README.md
+            git add README.md assets/intro.svg
             git commit -m "Update DeskHub version to ${{ steps.rel.outputs.tag }}"
             git push
           fi
