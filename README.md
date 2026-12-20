@@ -19,14 +19,16 @@ Python · SQL · JavaScript · HTML/CSS · Google Sheets · Jira · Git
 | <img src="https://github-readme-stats.vercel.app/api?username=Mundein&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&icon_color=e08a3c&border_color=30363d" alt="Michael Whisenand's GitHub stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mundein&layout=compact&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="Most used languages" /> |
 | --- | --- |
 
-<img src="https://streak-stats.demolab.com?user=Mundein&background=0d1117&border=30363d&ring=8ab4f8&fire=e08a3c&currStreakLabel=8ab4f8&sideLabels=c9d1d9&currStreakNum=f8fafc&sideNums=f8fafc&dates=7d8590" alt="GitHub streak" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mundein&background=0d1117&border=30363d&ring=8ab4f8&fire=e08a3c&currStreakLabel=8ab4f8&sideLabels=c9d1d9&currStreakNum=f8fafc&sideNums=f8fafc&dates=7d8590" alt="GitHub streak" />
+</p>
 
 <img src="https://raw.githubusercontent.com/Mundein/Mundein/main/assets/h-repos.svg" alt="Top repositories" />
 
-<a href="https://github.com/Mundein/deskhub-companion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=deskhub-companion&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="deskhub-companion" /></a>
-<a href="https://github.com/Mundein/labor-planning-analytics"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=labor-planning-analytics&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="labor-planning-analytics" /></a>
-<a href="https://github.com/Mundein/Mundein.github.io"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=Mundein.github.io&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="Mundein.github.io" /></a>
-<a href="https://github.com/Mundein/mwwebco"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=mwwebco&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="mwwebco" /></a>
+<a href="https://github.com/Mundein/deskhub-companion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=deskhub-companion&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="deskhub-companion" width="49%" /></a>
+<a href="https://github.com/Mundein/labor-planning-analytics"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=labor-planning-analytics&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="labor-planning-analytics" width="49%" /></a>
+<a href="https://github.com/Mundein/Mundein.github.io"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=Mundein.github.io&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="Mundein.github.io" width="49%" /></a>
+<a href="https://github.com/Mundein/mwwebco"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=mwwebco&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="mwwebco" width="49%" /></a>
 
 ---
 
