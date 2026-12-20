@@ -1,0 +1,56 @@
+name: Update DeskHub version line
+
+# Keeps the profile README's DeskHub version in step with the
+# latest deskhub-companion release, so the profile never goes stale.
+on:
+  schedule:
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read latest DeskHub release
+        id: rel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=$(gh api repos/Mundein/deskhub-companion/releases/latest --jq .tag_name)
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Rewrite the version marker if it moved
+        env:
+          TAG: ${{ steps.rel.outputs.tag }}
+        run: |
+          python3 - << 'EOF'
+          import os, re, pathlib
+          tag = os.environ["TAG"]
+          p = pathlib.Path("README.md")
+          text = p.read_text()
+          new = re.sub(
+              r"(<!-- version:start -->).*?(<!-- version:end -->)",
+              rf"\g<1>(currently {tag})\g<2>",
+              text,
+          )
+          if new != text:
+              p.write_text(new)
+              print(f"Updated to {tag}")
+          else:
+              print("Already current")
+          EOF
+
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "Update DeskHub version to ${{ steps.rel.outputs.tag }}"
+            git push
+          fi
