@@ -25,10 +25,10 @@ Python · SQL · JavaScript · HTML/CSS · Google Sheets · Jira · Git
 
 <img src="https://raw.githubusercontent.com/Mundein/Mundein/main/assets/h-repos.svg" alt="Top repositories" />
 
-<a href="https://github.com/Mundein/deskhub-companion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=deskhub-companion&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="deskhub-companion" width="49%" /></a>
-<a href="https://github.com/Mundein/labor-planning-analytics"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=labor-planning-analytics&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="labor-planning-analytics" width="49%" /></a>
-<a href="https://github.com/Mundein/Mundein.github.io"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=Mundein.github.io&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="Mundein.github.io" width="49%" /></a>
-<a href="https://github.com/Mundein/mwwebco"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=mwwebco&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="mwwebco" width="49%" /></a>
+| <a href="https://github.com/Mundein/deskhub-companion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=deskhub-companion&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="deskhub-companion" width="100%" /></a> | <a href="https://github.com/Mundein/labor-planning-analytics"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=labor-planning-analytics&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="labor-planning-analytics" width="100%" /></a> |
+| --- | --- |
+| <a href="https://github.com/Mundein/Mundein.github.io"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=Mundein.github.io&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="Mundein.github.io" width="100%" /></a> | <a href="https://github.com/Mundein/mwwebco"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Mundein&repo=mwwebco&bg_color=0d1117&title_color=8ab4f8&text_color=c9d1d9&border_color=30363d" alt="mwwebco" width="100%" /></a> |
+
 
 ---
 
