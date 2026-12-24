@@ -11,7 +11,7 @@
 Business Program Manager · Fleet Operations · Site Readiness
 
 - Business Program Manager at **Magnit**, supporting **Waymo**. Depot network readiness and the automated gate access rollout.
-- After hours: [DeskHub Companion](https://github.com/Mundein/deskhub-companion) <!-- version:start -->(currently v1.8.0)<!-- version:end --> and Sorrel.
+- After hours: [DeskHub Companion](https://github.com/Mundein/deskhub-companion) <!-- version:start -->(currently v1.9.0)<!-- version:end --> and Sorrel.
 - Los Angeles. Open to relocation.
 
 Tools: Python · SQL · JavaScript · HTML/CSS · Google Sheets · Jira · Git
